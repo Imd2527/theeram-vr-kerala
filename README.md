@@ -19,16 +19,17 @@ Open `index.html` in a browser. The website uses plain HTML, CSS and JavaScript;
 3. Select branch **main** and folder **/(root)**, then save.
 4. The expected URL is `https://imd2527.github.io/theeram-vr-kerala/`.
 
-## Final visual assets
-The latest HTML and CSS are committed. The matching high-resolution visual replacement bundle should be uploaded to the existing `assets/` folder. Keep the filenames unchanged:
-
-- `hero.webp` — supplied THEERAM cover
-- `closing.webp` — full-width closing image from pitch deck page 6
-- `enter-explore-interact.webp` — annotated Uruli panel from pitch deck page 5
-- `experience-grid.webp` — six original experience frames
+## Visual assets
+These higher-resolution assets are already present in `assets/`:
+- `hero.webp` — THEERAM cover image
+- `experience-grid.webp` — six experience frames
 - `process-board.webp` — spatial layout and Unreal blueprint montage
 
-After committing these five files, GitHub Pages will redeploy automatically. Hard-refresh with Ctrl + F5 to bypass cached images.
+Two additional deck-matched assets are referenced by the updated page and need to be added to the same `assets/` folder:
+- `closing.webp` — full-width closing background from pitch deck page 6
+- `enter-explore-interact.webp` — annotated Uruli information panel from pitch deck page 5
+
+The chat's **THEERAM_New_Deck_Images.zip** contains exactly these two new files in the correct `assets/` folder. Keep the filenames unchanged. After committing them to `main`, GitHub Pages should redeploy automatically. Hard-refresh with Ctrl + F5 to bypass cached images.
 
 ## Media note
 The YouTube film is embedded directly. The Windows `.exe` is intentionally not included; a Windows executable cannot run as a browser-based experience.
