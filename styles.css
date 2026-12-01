@@ -43,11 +43,11 @@
 .hero-img{transform:translate3d(0,var(--parallax-offset,0px),0) scale(1.05);animation:heroDrift 30s ease-in-out infinite alternate;will-change:transform}
 @keyframes heroDrift{from{object-position:49% 52%;filter:saturate(.93)}to{object-position:53% 47%;filter:saturate(1.09)}}
 .hero-shade{background:linear-gradient(90deg,rgba(5,22,19,.72),rgba(5,22,19,.28) 48%,rgba(5,22,19,.02) 100%),linear-gradient(0deg,rgba(5,22,19,.38),transparent 34%)}
-.idea-image.idea-scenic{background-image:linear-gradient(180deg,rgba(6,25,22,.05),rgba(6,25,22,.28)),url('assets/backwaters.webp');background-size:cover;background-position:center calc(50% + var(--parallax-offset,0px));background-repeat:no-repeat;transition:filter .7s ease;will-change:background-position}
+.idea-image.idea-scenic{background-image:linear-gradient(180deg,rgba(6,25,22,.05),rgba(6,25,22,.28)),url('assets/closing.webp');background-size:cover;background-position:center calc(50% + var(--parallax-offset,0px));background-repeat:no-repeat;transition:filter .7s ease;will-change:background-position}
 .idea-image.idea-scenic:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 15%,rgba(255,255,255,.11) 48%,transparent 75%);transform:translateX(-120%);animation:waterGlint 12s ease-in-out infinite}
 @keyframes waterGlint{0%,40%{transform:translateX(-120%)}72%,100%{transform:translateX(120%)}}
 .idea-image.idea-scenic:after{content:"THE BACKWATERS";font:italic 32px 'Playfair Display',serif;color:#f1ecdf;text-shadow:0 2px 18px rgba(0,0,0,.38);letter-spacing:.02em}
-.closing{background-image:linear-gradient(90deg,rgba(5,20,17,.76),rgba(5,20,17,.16)),url('assets/backwaters.webp');background-position:center,center calc(50% + var(--parallax-offset,0px));background-size:cover,cover;background-repeat:no-repeat;transition:background-position .1s linear}
+.closing{background-image:linear-gradient(90deg,rgba(5,20,17,.76),rgba(5,20,17,.16)),url('assets/closing.webp');background-position:center,center calc(50% + var(--parallax-offset,0px));background-size:cover,cover;background-repeat:no-repeat;transition:background-position .1s linear}
 .section-heading h2,.intro h2,.film h2,.closing h2{text-wrap:balance}
 .step{position:relative;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .step img,.step-visual{transition:transform .75s cubic-bezier(.2,.7,.2,1),filter .75s ease;border-radius:2px}
