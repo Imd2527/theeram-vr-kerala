@@ -46,17 +46,6 @@
   window.addEventListener("resize", requestScrollUpdate);
   updateScroll();
 
-  // The in-headset "Start Journey" CTA activates the Move guidance below.
-  const startJourney = document.getElementById("vrStartJourney");
-  if (startJourney) {
-    startJourney.addEventListener("click", () => {
-      const moveTab = document.querySelector('.vr-control-tab[data-control="move"]');
-      if (moveTab) moveTab.click();
-      const detail = document.querySelector(".vr-control-detail");
-      if (detail) detail.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
-    });
-  }
-
   // A soft cursor glow on desktop only.
   const aura = document.querySelector(".pointer-aura");
   if (aura && !reduceMotion && window.matchMedia("(pointer: fine)").matches) {
@@ -66,40 +55,4 @@
     }, { passive: true });
   }
 
-  // Interactive control selector mirrors the movement, gaze and hand cues in the headset UI.
-  const controlCopy = {
-    move: {
-      kicker: "01 / MOVE",
-      title: "Choose how you travel.",
-      text: "Walk with the joystick or teleport to a point in the environment. Switch between modes whenever you like."
-    },
-    look: {
-      kicker: "02 / LOOK",
-      title: "Look around and take it in.",
-      text: "Turn your head to explore the backwaters, houseboat details and cultural objects in your own time."
-    },
-    interact: {
-      kicker: "03 / INTERACT",
-      title: "Select a detail to discover its story.",
-      text: "Point towards a highlighted object and select it to open a short, contextual information panel."
-    }
-  };
-  const tabs = document.querySelectorAll(".vr-control-tab[data-control]");
-  const kicker = document.getElementById("vrDetailKicker");
-  const title = document.getElementById("vrDetailTitle");
-  const text = document.getElementById("vrDetailText");
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const content = controlCopy[tab.dataset.control];
-      if (!content) return;
-      tabs.forEach((item) => {
-        const active = item === tab;
-        item.classList.toggle("is-active", active);
-        item.setAttribute("aria-selected", active ? "true" : "false");
-      });
-      if (kicker) kicker.textContent = content.kicker;
-      if (title) title.textContent = content.title;
-      if (text) text.textContent = content.text;
-    });
-  });
 })();
