@@ -46,6 +46,17 @@
   window.addEventListener("resize", requestScrollUpdate);
   updateScroll();
 
+  // The in-headset "Start Journey" CTA activates the Move guidance below.
+  const startJourney = document.getElementById("vrStartJourney");
+  if (startJourney) {
+    startJourney.addEventListener("click", () => {
+      const moveTab = document.querySelector('.vr-control-tab[data-control="move"]');
+      if (moveTab) moveTab.click();
+      const detail = document.querySelector(".vr-control-detail");
+      if (detail) detail.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+    });
+  }
+
   // A soft cursor glow on desktop only.
   const aura = document.querySelector(".pointer-aura");
   if (aura && !reduceMotion && window.matchMedia("(pointer: fine)").matches) {
