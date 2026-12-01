@@ -57,7 +57,7 @@
   })).then((segments) => {
     const spriteBase64 = segments.join("");
     if (spriteBase64.length !== 65712) throw new Error("The replacement image grid is incomplete.");
-    const spriteBackground = "url(\\\"data:image/webp;base64," + spriteBase64 + "\\\")";
+    const spriteBackground = 'url("data:image/webp;base64,' + spriteBase64 + '")';
     document.querySelectorAll(".step-visual").forEach((visual) => {
       visual.style.backgroundImage = spriteBackground;
     });
