@@ -193,3 +193,9 @@
  #vrStartJourney{font-size:8px;padding:9px 10px}
 }
 @media(prefers-reduced-motion:reduce){.vr-guide-window{animation:none!important}}
+
+
+/* Restore the original How It Works image treatment from the previous build */
+.panel-figure{margin:0;background:transparent;padding:0}
+.panel-figure img{width:100%;height:auto;display:block;object-fit:contain;border:1px solid #af7941}
+.panel-figure figcaption{font-size:10px;color:#6e756c;text-align:right;margin-top:12px}
