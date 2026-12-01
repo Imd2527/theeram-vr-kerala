@@ -19,3 +19,17 @@
 .flow-strip{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:55px;padding:23px 26px;border-top:1px solid rgba(194,139,77,.6);border-bottom:1px solid rgba(194,139,77,.6);font-size:12px;color:#d9d6c8}
 .flow-strip b{font-size:18px;color:var(--gold);font-weight:400}
 @media(max-width:520px){.hero-copy{right:6vw;bottom:24px}.flow-strip{align-items:flex-start;flex-direction:column;gap:5px}.flow-strip b{transform:rotate(90deg);margin-left:3px}}
+
+
+/* THEERAM deck-matched visual refinements */
+.hero{background:#102b27}
+.hero-img{object-position:center center}
+.hero-shade{background:linear-gradient(0deg,rgba(5,22,19,.42),transparent 24%)}
+.panel-figure img{width:100%;height:auto;object-fit:contain;border:0}
+.panel-figure{background:#173a36;padding:0}
+.panel-figure figcaption{color:#64746c}
+.flow-strip{background:#102c26;color:#f1ecdf;border:1px solid rgba(194,139,77,.65);border-top-width:1px;border-bottom-width:1px;border-radius:2px}
+.flow-strip span{color:#f7f1e5;font-weight:600;letter-spacing:.02em}
+.flow-strip b{color:#e3ae6e}
+.closing{background-image:linear-gradient(90deg,rgba(5,20,17,.84),rgba(5,20,17,.12)),url('assets/closing.webp');background-position:center,center 50%;background-size:cover,cover;background-repeat:no-repeat}
+@media(max-width:520px){.flow-strip{align-items:flex-start;flex-direction:column;gap:5px}.flow-strip b{transform:rotate(90deg);margin-left:3px}}
