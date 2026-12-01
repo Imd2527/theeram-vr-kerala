@@ -46,6 +46,25 @@
   window.addEventListener("resize", requestScrollUpdate);
   updateScroll();
 
+  // Load the sharper six-stage image sprite in chunks, then swap the existing card backgrounds.
+  const experienceImageParts = Array.from({ length: 17 }, (_, index) =>
+    "assets/grid-sprite-parts/part-" + String(index + 1).padStart(2, "0") + ".txt"
+  );
+  Promise.all(experienceImageParts.map(async (path) => {
+    const response = await fetch(path, { cache: "force-cache" });
+    if (!response.ok) throw new Error("Image segment unavailable: " + path);
+    return (await response.text()).trim();
+  })).then((segments) => {
+    const spriteBase64 = segments.join("");
+    if (spriteBase64.length !== 65712) throw new Error("The replacement image grid is incomplete.");
+    const spriteBackground = "url(\\\"data:image/webp;base64," + spriteBase64 + "\\\")";
+    document.querySelectorAll(".step-visual").forEach((visual) => {
+      visual.style.backgroundImage = spriteBackground;
+    });
+  }).catch((error) => {
+    console.error("Could not load the updated THEERAM experience images; retaining the previous image grid.", error);
+  });
+
   // A soft cursor glow on desktop only.
   const aura = document.querySelector(".pointer-aura");
   if (aura && !reduceMotion && window.matchMedia("(pointer: fine)").matches) {
