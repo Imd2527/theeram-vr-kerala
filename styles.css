@@ -199,3 +199,13 @@
 .panel-figure{margin:0;background:transparent;padding:0}
 .panel-figure img{width:100%;height:auto;display:block;object-fit:contain;border:1px solid #af7941}
 .panel-figure figcaption{font-size:10px;color:#6e756c;text-align:right;margin-top:12px}
+
+
+/* THEERAM closing credit and Behance case study */
+.site-footer{align-items:center}
+.footer-credit{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.footer-credit strong{font-family:'Playfair Display',serif;font-size:19px;font-weight:600;letter-spacing:.15em;color:var(--cream)}
+.footer-credit span{font-size:10px;letter-spacing:.06em;color:#aeb6ac}
+.footer-credit .case-study-link{font-size:10px;letter-spacing:.08em;text-transform:none;color:#d8b078;text-decoration:none;transition:color .25s ease,text-decoration-color .25s ease}
+.footer-credit .case-study-link:hover{color:#f0d7a2;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:520px){.footer-credit{gap:7px}.footer-credit span{line-height:1.6}}
